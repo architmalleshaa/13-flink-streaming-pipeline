@@ -1,4 +1,4 @@
-.PHONY: help setup data run status evidence test
+.PHONY: help setup data run recovery-comparison status evidence test
 
 help:
 	@echo 'setup data run test status evidence'
@@ -14,6 +14,8 @@ data:
 
 run:
 	bash scripts/run_pipeline.sh
+
+recovery-comparison: run
 
 status:
 	@python3 scripts/evidence_gate.py

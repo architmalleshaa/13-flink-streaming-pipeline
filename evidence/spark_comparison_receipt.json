@@ -1,0 +1,13 @@
+{
+  "generated_at_utc": "2026-10-09T05:54:40.782320+00:00",
+  "spark_version": "4.0.1",
+  "execution_mode": "Spark Structured Streaming availableNow file source",
+  "on_time_unique_events": 232,
+  "flink_window_rows": 20,
+  "spark_window_rows": 20,
+  "window_keys_match": true,
+  "event_counts_match": true,
+  "maximum_average_speed_delta": 0.0,
+  "maximum_temperature_delta": 0.0,
+  "comparison_verified": true
+}

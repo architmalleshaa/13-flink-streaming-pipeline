@@ -1,0 +1,8 @@
+{"eventId":"evt-00000","vehicleId":"vehicle-00","eventTimeMs":1791460800000,"speedMph":57.38,"engineTempF":176.25}
+{"eventId":"evt-00001","vehicleId":"vehicle-01","eventTimeMs":1791460801000,"speedMph":44.63,"engineTempF":186.16}
+{"eventId":"evt-00002","vehicleId":"vehicle-02","eventTimeMs":1791460802000,"speedMph":60.78,"engineTempF":208.83}
+{"eventId":"evt-00003","vehicleId":"vehicle-03","eventTimeMs":1791460803000,"speedMph":66.23,"engineTempF":179.35}
+{"eventId":"evt-00004","vehicleId":"vehicle-04","eventTimeMs":1791460804000,"speedMph":49.77,"engineTempF":176.49}
+{"eventId":"evt-00005","vehicleId":"vehicle-00","eventTimeMs":1791460805000,"speedMph":42.65,"engineTempF":200.27}
+{"eventId":"evt-00006","vehicleId":"vehicle-01","eventTimeMs":1791460806000,"speedMph":35.93,"engineTempF":184.94}
+{"eventId":"evt-00007","vehicleId":"vehicle-02","eventTimeMs":1791460807000,"speedMph":57.75,"engineTempF":202.25}

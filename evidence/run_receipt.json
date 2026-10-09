@@ -1,14 +1,30 @@
 {
-  "generated_at_utc": "2026-10-09T03:49:16.026483+00:00",
-  "input_messages": 207,
-  "unique_events": 200,
-  "duplicate_messages": 7,
-  "window_metrics": 21,
-  "aggregated_event_count": 200,
-  "deduplication_reconciled": true,
-  "elapsed_seconds": 9,
-  "input_messages_per_second": 23.0,
+  "generated_at_utc": "2026-10-09T05:54:31.363371+00:00",
+  "input_messages": 249,
+  "unique_events": 240,
+  "duplicate_messages": 9,
+  "window_metrics": 20,
+  "aggregated_event_count": 232,
+  "late_event_count": 8,
+  "late_event_ids": [
+    "evt-00000",
+    "evt-00001",
+    "evt-00002",
+    "evt-00003",
+    "evt-00004",
+    "evt-00005",
+    "evt-00006",
+    "evt-00007"
+  ],
+  "deduplication_and_late_event_reconciled": true,
+  "elapsed_seconds": 18,
+  "input_messages_per_second": 13.83,
   "event_time_windows": true,
   "watermark_out_of_orderness_seconds": 5,
-  "checkpoint_interval_ms": 1000
+  "checkpoint_interval_ms": 1000,
+  "restart_attempts": [
+    "attempt=0",
+    "attempt=1"
+  ],
+  "checkpoint_restart_verified": true
 }
