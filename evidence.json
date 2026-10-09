@@ -1,0 +1,45 @@
+{
+  "project": "Kafka-to-Flink Fleet Streaming Pipeline",
+  "status": "planned",
+  "created": "2026-10-08",
+  "claims": {
+    "Apache_Flink": {
+      "status": "planned",
+      "requirements": [
+        "real Flink job runs",
+        "event-time and watermark behavior tested",
+        "state and checkpoint recovery demonstrated"
+      ],
+      "evidence_paths": [],
+      "measured_results": []
+    },
+    "Kafka": {
+      "status": "planned",
+      "requirements": [
+        "bounded producer and topics configured",
+        "replay input is reproducible"
+      ],
+      "evidence_paths": [],
+      "measured_results": []
+    },
+    "stream_processing": {
+      "status": "planned",
+      "requirements": [
+        "late events measured",
+        "duplicate and replay handling verified",
+        "sink semantics documented"
+      ],
+      "evidence_paths": [],
+      "measured_results": []
+    },
+    "performance": {
+      "status": "planned",
+      "requirements": [
+        "latency and throughput measured",
+        "comparison with Spark Structured Streaming recorded"
+      ],
+      "evidence_paths": [],
+      "measured_results": []
+    }
+  }
+}
