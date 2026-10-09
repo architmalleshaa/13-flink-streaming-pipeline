@@ -13,10 +13,9 @@ pending = {name: item for name, item in claims.items() if item["status"] != "ver
 for name, item in claims.items():
     print(f"{name}: {item['status']}")
 if args.check and pending:
-    print("
-Resume evidence gate is CLOSED.")
+    print()
+    print("Resume evidence gate is CLOSED.")
     print("Unverified:", ", ".join(pending))
     raise SystemExit(1)
-print("
-Resume evidence gate is OPEN." if not pending else "
-Project remains planned or in progress.")
+print()
+print("Resume evidence gate is OPEN." if not pending else "Project remains planned or in progress.")
