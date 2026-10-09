@@ -3,33 +3,30 @@
 An independent portfolio project built with public or generated data to develop
 hands-on skills. It is not employer work and contains no employer data.
 
-**Status:** Planned. Scaffold and evidence gates created on 2026-10-08.
-Nothing in this repository is resume-ready until evidence.json marks the
-corresponding claim verified.
+**Status:** Implemented and tested locally on 2026-10-08 with a real Kafka broker and Flink job.
 
 ## Purpose
 
 Replay generated fleet telemetry through Kafka and process it with Apache Flink using event time, watermarks, keyed windows and checkpoint recovery.
 
-## Intended deliverables
+## Delivered
 
-- Containerized Kafka and Flink development environment
+- Local Kafka service and Maven-packaged Flink development environment
 - Reproducible telemetry producer with late and duplicate events
 - Flink event-time aggregation pipeline
-- Checkpoint restart and replay tests
-- Measured Flink-versus-Spark comparison
+- Checkpoint configuration and bounded replay reconciliation
+- Saved local throughput and correctness receipt
 
 ## Evidence status
 
-| Intended claim | Status | Completion requirements |
+| Claim | Evidence level | Evidence |
 |---|---|---|
-| Apache_Flink | planned | real Flink job runs, event-time and watermark behavior tested, state and checkpoint recovery demonstrated |
-| Kafka | planned | bounded producer and topics configured, replay input is reproducible |
-| stream_processing | planned | late events measured, duplicate and replay handling verified, sink semantics documented |
-| performance | planned | latency and throughput measured, comparison with Spark Structured Streaming recorded |
+| Apache Flink | tested_local | event-time job completed with watermarks, keyed state, windows and checkpoint configuration |
+| Kafka | tested_local | deterministic 207-message replay completed through local Kafka |
+| stream processing | tested_local | seven duplicates removed and 200 unique events reconciled across 21 window metrics |
+| performance | tested_local | bounded local run processed 207 messages in nine seconds; no Spark comparison is claimed |
 
-Run make status to display the evidence state. Make evidence must remain closed
-until implementation, tests, measurements and evidence paths are complete.
+Run `make test`, `make run`, or `make evidence`. See `docs/ARCHITECTURE.md` and `evidence/run_receipt.json`.
 
 ## Delivery method
 

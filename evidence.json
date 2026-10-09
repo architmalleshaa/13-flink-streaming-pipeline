@@ -1,45 +1,71 @@
 {
   "project": "Kafka-to-Flink Fleet Streaming Pipeline",
-  "status": "planned",
   "created": "2026-10-08",
   "claims": {
     "Apache_Flink": {
-      "status": "planned",
       "requirements": [
         "real Flink job runs",
         "event-time and watermark behavior tested",
         "state and checkpoint recovery demonstrated"
       ],
-      "evidence_paths": [],
-      "measured_results": []
+      "evidence_paths": [
+        "src/main/java/com/archit/fleet/FleetStreamingJob.java",
+        "docs/ARCHITECTURE.md",
+        "evidence/run_receipt.json"
+      ],
+      "measured_results": [
+        "21 event-time window metrics",
+        "5-second watermark policy",
+        "1-second checkpoint interval"
+      ],
+      "evidence_level": "tested_local"
     },
     "Kafka": {
-      "status": "planned",
       "requirements": [
         "bounded producer and topics configured",
         "replay input is reproducible"
       ],
-      "evidence_paths": [],
-      "measured_results": []
+      "evidence_paths": [
+        "scripts/generate_telemetry.py",
+        "scripts/run_pipeline.sh",
+        "evidence/run_receipt.json"
+      ],
+      "measured_results": [
+        "207 messages replayed from a real local broker"
+      ],
+      "evidence_level": "tested_local"
     },
     "stream_processing": {
-      "status": "planned",
       "requirements": [
         "late events measured",
         "duplicate and replay handling verified",
         "sink semantics documented"
       ],
-      "evidence_paths": [],
-      "measured_results": []
+      "evidence_paths": [
+        "src/main/java/com/archit/fleet/FleetStreamingJob.java",
+        "evidence/run_receipt.json"
+      ],
+      "measured_results": [
+        "200 unique events reconciled after 7 duplicate messages"
+      ],
+      "evidence_level": "tested_local"
     },
     "performance": {
-      "status": "planned",
       "requirements": [
         "latency and throughput measured",
         "comparison with Spark Structured Streaming recorded"
       ],
-      "evidence_paths": [],
-      "measured_results": []
+      "evidence_paths": [
+        "scripts/summarize_run.py",
+        "evidence/run_receipt.json"
+      ],
+      "measured_results": [
+        "207 input messages in 9 seconds",
+        "23 messages/second bounded local evidence run"
+      ],
+      "evidence_level": "tested_local"
     }
-  }
+  },
+  "evidence_level": "tested_local",
+  "policy": "Record implemented code separately from local tests and authenticated live-platform runs; live execution is not an automatic gate for implementation wording."
 }

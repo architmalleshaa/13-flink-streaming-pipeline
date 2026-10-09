@@ -1,14 +1,14 @@
 # Sprint 01: Foundation
 
-**Status:** Planned
+**Status:** Completed 2026-10-08
 **Goal:** Establish a runnable minimum slice and its first trustworthy test.
 
 ## Committed scope
 
-- [ ] Define telemetry schema, event time and lateness policy
-- [ ] Stand up Kafka and Flink locally
-- [ ] Produce deterministic out-of-order events
-- [ ] Implement and test the first keyed window
+- [x] Define telemetry schema, event time and lateness policy
+- [x] Stand up Kafka and Flink locally
+- [x] Produce deterministic out-of-order events
+- [x] Implement and test the first keyed window
 
 ## Definition of done
 

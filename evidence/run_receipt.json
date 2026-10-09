@@ -1,0 +1,14 @@
+{
+  "generated_at_utc": "2026-10-09T03:49:16.026483+00:00",
+  "input_messages": 207,
+  "unique_events": 200,
+  "duplicate_messages": 7,
+  "window_metrics": 21,
+  "aggregated_event_count": 200,
+  "deduplication_reconciled": true,
+  "elapsed_seconds": 9,
+  "input_messages_per_second": 23.0,
+  "event_time_windows": true,
+  "watermark_out_of_orderness_seconds": 5,
+  "checkpoint_interval_ms": 1000
+}
